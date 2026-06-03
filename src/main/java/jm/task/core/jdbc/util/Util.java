@@ -10,7 +10,7 @@ import java.sql.*;
 public class Util {
     // реализуйте настройку соеденения с БД
 
-    private static final String DB_URL = "jdbc:mysql://localhost:3306/mydatabase?useSSL=false&serverTimezone=UTC";
+    private static final String DB_URL = "jdbc:mysql://localhost:3306/mydatabase?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
     private static final String DB_USER = "root";
     private static final String DB_PASS = "568K32lmt91LL";
     private static final String DB_DRIVER = "com.mysql.cj.jdbc.Driver";
